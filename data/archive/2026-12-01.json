@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-01T01:43:16Z",
+  "timezone": "Asia/Taipei",
+  "items": [
+    {
+      "id": "2026-12-01-executive-summary",
+      "title": "30 秒摘要｜感恩節週末沒有大廠旗艦發布；真正跨界的是多模態檢索與可進後製的完整聲音軌",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral / ByteDance Seed / OpenCode / StepFun",
+      "publishedAt": "2026-12-01",
+      "category": "摘要",
+      "summary": "11 月 27 日至 12 月 1 日值得留下的只有四件事。Mistral Clipstral 把圖片、16 幀影片與多語文字放進同一個 1024 維向量空間，直接對準你的貼圖推薦；ByteDance Seed Audio 1.5 能讀影片，在一次最長 6 分鐘的生成中交付可分離的人聲、音效與環境軌；OpenCode 把本機 coding session 帶到手機，並加入排程／事件驅動 automations；Step 5 則以低價、100 萬 token、影片輸入進入 API，但現有獨立指標不足以讓你從 GPT-6.2 或 Gemini 4 換過去。OpenAI、Anthropic、Google、Meta、Microsoft、Adobe、NVIDIA 與 xAI 在這個窗口沒有通過門檻的新旗艦產品。",
+      "whyItMatters": "你已經有 ChatGPT Plus＋Codex＋Google Pro，本期不需要再訂一個通用聊天工具。值得花時間的是現有組合沒有原生完整處理的兩種資料面：跨文字／圖片／影片的同一套可自架向量，以及由影片直接生成、又能進 DAW 後製的分軌聲音。",
+      "opportunity": "沒有足夠證據支持另開獨立 SaaS。最可信的價值是把 Clipstral 納入貼圖推薦作業的離線 baseline，驗證繁中語意與視覺梗圖是否真的勝過目前的 CLIP／文字向量；這是研究實驗，不先包裝成產品。",
+      "action": "本週只做兩個測試：45 分鐘用 50–100 張貼圖比較 Clipstral 與現有 embedding 的 Recall@10；30 分鐘拿一段自有短片試 Seed Audio 1.5 的分軌與時間點控制。其餘不加訂閱。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-01-mistral-clipstral",
+      "title": "1｜最大能力跳躍：Clipstral 用同一套向量搜尋圖片、影片與多語文字，正好能重做你的貼圖推薦 baseline",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-11-30",
+      "category": "Try now",
+      "summary": "Mistral 11 月 30 日發布 Mistral Multimodal Embed（Clipstral）：1.24B 參數、1024 維 embedding，可把原始比例圖片、16 幀影片片段與任意長度多語文字放進共享向量空間，支援文字找圖／影片、以圖找圖、零樣本分類、去重與資料清理。權重與推論程式以 Apache 2.0 開放；官方宣稱在 4B 以下開放多模態模型中，影像與影片檢索最強，但這仍是供應商評測。完整模型需單張 H100／H200，並非一般筆電本地模型。",
+      "whyItMatters": "ChatGPT＋Codex 可以幫你寫推薦系統，但不會替你提供可重複計算、可保存、可批次搜尋的專用多模態向量。Clipstral 的文字—圖片共空間直接命中你 HW3 貼圖推薦的核心問題，也比把 caption 與圖像分成兩條 pipeline 更容易驗證。",
+      "opportunity": "近期價值是研究與作品集：用繁中查詢、網路語氣與貼圖梗建立小型 benchmark。若它在 3 個不同使用者資料集都顯著勝過現有 baseline，再考慮做 LINE／Discord 貼圖搜尋服務；主要風險是 H100 成本、短影片固定 16 幀，以及供應商 benchmark 未代表台灣貼圖。",
+      "action": "Try now｜花 45–60 分鐘抽 50–100 張貼圖、寫 20 個繁中查詢；固定同一候選集，比較現有 embedding 與 Clipstral 的 Recall@5／10 和三種失敗類型。先用公開 demo 或雲端 GPU，不買硬體。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-01-seed-audio-1-5",
+      "title": "2｜Seed Audio 1.5 直接看影片配完整聲音：最長 6 分鐘，對白、音效、環境音可分軌交付",
+      "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "source": "ByteDance Seed",
+      "publishedAt": "2026-11-30",
+      "category": "Try now",
+      "summary": "ByteDance 11 月 30 日推出 Seed Audio 1.5。它可同時接受文字、最多 6 段參考音訊與影片，依畫面生成對白、音效、音樂與環境音；單次最長由 2 分鐘延長到 6 分鐘，所有聲音元素都能用 timestamp 控制，並可依角色或聲音類型輸出獨立音軌。影片配音支援 30+ 語言，現已在 Dreamina 等平台提供。官方承認複雜長片仍可能漏指令、分軌仍會串音。",
+      "whyItMatters": "ChatGPT 能幫你寫旁白或產生短音訊，但沒有把影片理解、長段落配樂／音效、角色對白與可編輯分軌一次交付。這跨進真正的後製工作面，特別適合把研究 demo、課程影片或產品短片從靜音素材快速推到可剪輯初稿。",
+      "opportunity": "可做台灣教育與研究 demo 的『短片聲音初稿』服務：目標客群是沒有音效師的小型團隊，最小交付是一支 60–90 秒影片＋分軌 WAV＋繁中旁白。風險是 Dreamina 的地區／商用授權、中文口音、串音與版權素材。先驗證品質，不先販售。",
+      "action": "Try now｜用一段 30–60 秒、你擁有權利的無聲 demo，指定 2 個音效時間點、1 段環境音與繁中旁白；下載分軌後在剪輯軟體檢查同步、串音與可編輯性。",
+      "score": "關聯 4/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-01-opencode-mobile-automations",
+      "title": "3｜OpenCode 把本機 coding agent 變成遠端值班員：手機語音續跑、審批，桌面端再用事件與排程喚醒 session",
+      "url": "https://opencode.ai/mobile",
+      "source": "OpenCode",
+      "publishedAt": "2026-11-29",
+      "category": "Watch",
+      "summary": "OpenCode Mobile 可從 iPhone 以語音啟動或接續本機 session、查看改動並核准權限，QR／一次性連結 5 分鐘到期，跨網路經 OpenTunnel；電腦仍需開機並執行 OpenCode。11 月 29 日 v2.4.3 同時在 Desktop 加入 Automations，可查看、暫停或刪除跨 server 的排程與事件驅動 session，手機通知包含問題、錯誤與權限細節。Android 尚未推出。",
+      "whyItMatters": "Codex Cloud 已能讓任務在雲端持續，OpenCode 的不同邊界是『你自己的電腦、模型供應商與 MCP 環境』可在離開桌面後繼續跑，而且權限審批回到手機。若你有只能在 NYCU VPN、GPU 或本機資料上執行的任務，這比單純手機聊天更有價值。",
+      "opportunity": "對個人 repo 不需要另做產品；最有用的是把長測試、資料抓取或 GPU job 的失敗通知與人工批准搬到手機。關鍵風險是主機常駐、OpenTunnel 暴露面、BYO 模型成本與自動化誤操作。",
+      "action": "Watch｜若你有 iPhone，先花 20 分鐘只配對一個無敏感憑證的測試 repo，驗證斷線、權限拒絕與主機休眠行為；不要先開跨網路 production session。Android 使用者等待正式版。",
+      "score": "關聯 4/5｜新能力 4/5｜商機 2/5"
+    },
+    {
+      "id": "2026-12-01-stepfun-step-5",
+      "title": "4｜Step 5 以低價把 100 萬 token、影片輸入與長任務帶進 API；但還沒有理由取代你的 GPT-6.2／Gemini 4",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "source": "StepFun / Vercel AI Gateway",
+      "publishedAt": "2026-11-30",
+      "category": "Watch",
+      "summary": "StepFun 的 Step 5 於 11 月 30 日進入 Vercel AI Gateway。它接受文字、圖片與影片，提供 100 萬 token context、最長 64K 輸出，主打 coding、研究、長報告與工具使用，定價約每百萬 input／output token 1／2.7 美元。供應商稱正式版比 Preview 用更少 token 完成複雜任務；但官方沒有完整新評測，第三方綜合指標仍不足以證明它優於 GPT-6.2 或 Gemini 4，且正式版未開放權重。",
+      "whyItMatters": "它不是能力升級，而是成本與輸入型態的壓力測試：如果你的 HugAgent 或交易研究要一次讀大量文件、圖表與影片，低價 1M context 可能適合做第一輪篩選；最終判斷仍應交給你已付費且較可靠的模型。",
+      "opportunity": "可做 cheap-first routing，但前提是你自己的繁中、金融與 repo 任務通過率不明顯下降。最小實驗是固定 10 個任務，比較總成本、完成時間、引用正確率與後續修正成本；若省 token 卻增加人工複核，就沒有商機。",
+      "action": "Watch｜先不換主力模型。等獨立長任務評測與台灣可用性穩定；只有 API 成本成為 HugAgent 瓶頸時，再花 30 分鐘跑 3 個去識別化任務。",
+      "score": "關聯 3/5｜新能力 3/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-01-opportunity-verdict",
+      "title": "本期商機｜沒有夠強的新獨立產品；先把 Clipstral 變成貼圖推薦的可驗證優勢",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Editorial decision",
+      "publishedAt": "2026-12-01",
+      "category": "商機",
+      "summary": "可信目標使用者是找不到合適貼圖的繁中聊天使用者；痛點是關鍵字無法捕捉情緒、反諷、畫面與網路語氣。最小 MVP 是 500–2,000 張已授權貼圖、20–50 個真實繁中查詢、Clipstral 向量檢索與一個簡單搜尋頁。分發可從 NYCU 同學、Discord bot 或現有作業 demo 開始；若三週留存成立，再測每月小額訂閱或貼圖商店導流。最大風險是授權、GPU／API 成本、私人聊天資料，以及 LINE 平台分發限制。",
+      "whyItMatters": "Clipstral 剛好補上你現有專案最難的一層，但模型發布不等於市場。只有它在真實查詢上顯著提高命中率，且使用者願意重複使用，才可能從作業變成產品。",
+      "opportunity": "判定：No strong standalone opportunity this cycle。升級條件是 Recall@10 相對 baseline 提升至少 20%，10 位使用者中至少 5 位一週內重複使用，並取得可合法展示與索引的貼圖來源。",
+      "action": "不開新 repo｜先在現有推薦作業加入 Clipstral 實驗分支與固定 benchmark；結果達標後才做 bot 或搜尋頁。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-01-watchlist",
+      "title": "觀察清單｜Clipstral 繁中貼圖實測、Seed Audio 授權、OpenCode 隧道安全、re:Invent 真正 GA 公告",
+      "url": "https://press.aboutamazon.com/aws/2026/3/aws-and-cerebras-collaboration-aims-to-set-a-new-standard-for-ai-inference-speed-and-performance-in-the-cloud",
+      "source": "Mistral / ByteDance / OpenCode / AWS",
+      "publishedAt": "2026-12-01",
+      "category": "Watchlist",
+      "summary": "下次只追四個升榜條件：Clipstral 是否在繁中貼圖／梗圖檢索勝過現有 baseline；Seed Audio 1.5 的台灣可用性、商用授權與分軌串音；OpenCode OpenTunnel 的安全文件、Android 與主機休眠恢復；AWS re:Invent 是否真的宣布 Cerebras CS-3 在 Bedrock 正式可用、區域與價格。AI郵報 11 月 30 日把 AWS／Cerebras寫成當日整合，但 AWS 一手公告日期是 3 月 13 日且當時只說稍後推出；在新的 GA 文件出現前不列主榜。OpenAI Agent Builder 與舊 Evals 下線、Cyber Monday 優惠、HBM 價格傳聞與無新證據的 Gemini 自我改進訪談也都不值得你改工作流。",
+      "whyItMatters": "這些條件會真正影響模型選擇、資料安全、內容授權或基礎設施成本；只有二手標題、供應商自評或促銷不構成採用理由。",
+      "opportunity": "若 Clipstral 的真實使用者測試達標，才升級成產品機會；Seed Audio 需先確認商用權利，OpenCode 需先通過安全演練。",
+      "action": "Watch｜保留現有訂閱與架構；沒有新的官方 GA、授權或獨立品質證據，就不重複報導。",
+      "score": "關聯 4/5｜新能力 4/5｜商機 3/5"
+    }
+  ]
+}
