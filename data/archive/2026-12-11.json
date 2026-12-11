@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-12-11T01:58:00Z",
+  "timezone": "Asia/Taipei",
+  "items": [
+    {
+      "id": "2026-12-11-executive-summary",
+      "title": "30 秒摘要｜本輪不是模型分數競賽：AI 開始取得工作身分、把平面圖拆成可編輯物件，並接手物理工程的迭代迴圈",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "Google / OpenAI",
+      "publishedAt": "2026-12-11",
+      "category": "摘要",
+      "summary": "12 月 8–11 日有五件事過線。最大能力跳躍是 Google 把 Gemini 企業 Agent 推向全球：它可直接在 Gmail、Sheets、Jira、Slack、Salesforce 等系統行動，並建立有獨立身分、可持續協作的 team minis；同一平台還可選 Claude，OpenAI 模型也將進入預覽。Nano Banana 3 把生成圖變成可分層、可點選物件、可保留角色與版面的編輯工作流。Gemini Notebook 則用 Gemini 4 處理最多 600 份來源、改善引用與表格計算。OpenAI 公布 Astra 在 Mazda 的 CAD、網格、模擬與設計迭代案例，也展示 Codex 已能參與重大漏洞的影響分析與臨時防護。",
+      "whyItMatters": "你已經有 ChatGPT Plus＋Codex＋Google Pro，本輪值得加進工作流的不是另一個聊天訂閱，而是兩個現成入口：用 Nano Banana 3 做可控資產編修；用 Gemini Notebook 對論文庫做有引用的綜合與計算。Gemini 企業 Agent 與 Astra 工程案例則要理解能力邊界，但目前不值得為個人用途買企業方案。",
+      "opportunity": "沒有足夠強的新產品機會。最接近的是把『可分層影像編修＋版本化素材』用在教育內容或小商家的大量變體製作，但 Google 已直接進入 Adobe、Figma、Flow 與 Docs；只有你能取得繁中教育素材的明確痛點、人工時間基準與付費意願時才成立。",
+      "action": "本週只做兩個 30 分鐘測試：拿同一組 CAP 教材圖測 Nano Banana 3 的分層、換字與透明背景；再把一個研究題目的 20–50 份來源放進 Gemini Notebook，核對 10 個引用與 3 個表格計算。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-11-gemini-business-agent",
+      "title": "1｜最大能力跳躍：Gemini 企業 Agent 全球上線，team minis 有自己的工作身分並可跨系統持續協作",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "Google",
+      "publishedAt": "2026-12-09",
+      "category": "Watch",
+      "summary": "Google 12 月 9 日把 Gemini 企業 Agent 擴至全球 web 與 mobile。它可從 Gmail AI Inbox 啟動多步任務，在 Sheets、BigQuery、Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等工具讀取授權資料並採取行動。預覽中的 personal／team minis 可無程式碼建立；team minis 用於跨成員與系統的持續協調。管理員現在可加入 Claude Opus 5.5、Sonnet 5.5，OpenAI 模型預計下一週進入預覽。Google 另稱 Knowledge Catalog 在其測試中可讓答案近 4 倍準確、延遲降至多 33%、token 降至多 75%，屬供應商數據。",
+      "whyItMatters": "Codex 很會完成 repo 任務，但你的 Plus 帳號不是一個有組織身分、權限與持續責任的隊友。team minis 把 Agent 從『我開一個 session』推到『組織建立一名可被治理的數位同事』，而且把多家 frontier model 放在同一資料與權限層。這是工作流架構的改變，不只是 Gemini 回答更好。",
+      "opportunity": "真正機會在 minis 的導入與治理：權限、責任邊界、評估與失敗回復，而不是再包一個聊天 UI。對個人開發者仍缺價格、台灣企業可用方案與外部成功率，現在不適合開發。",
+      "action": "Watch｜不用買企業方案。花 30 分鐘把你最常跨 Gmail／Drive／GitHub 做的一條流程畫成資料來源、可寫入動作、批准點與失敗回復；等個人 Agent 或可試用方案開放時直接用同一 rubric 評測。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-11-nano-banana-3",
+      "title": "2｜Nano Banana 3 把生成圖變成編輯器：物件可點選、平面圖可拆層、透明背景與多輪一致性直接可用",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google",
+      "publishedAt": "2026-12-08",
+      "category": "Try now",
+      "summary": "Google 12 月 8 日發布 Nano Banana 3。它能用點選、塗畫或文字鎖定單一物件，在不破壞其餘場景下修改；也能把一張平面圖拆成背景、物件與文字等層，補出被遮住區域，支援精確色碼、透明背景、角色與版面跨多輪一致，以及最高 8K 放大。已在 Gemini app、Flow、Gemini API／AI Studio、Gemini Notebook、Adobe、Figma 等入口推出；Google AI Pro 使用者可在 Docs、Slides、Drive 與 Pics 使用部分功能。輸出附 SynthID 與 C2PA。",
+      "whyItMatters": "ChatGPT Images 能生成與修改圖片，但對『只改這個物件、保留其他像素與版面，再交給設計工具』仍常要反覆重生。可點選物件與拆層把它推進真正的資產編修流程，而且你已付 Google Pro，試用成本接近零。",
+      "opportunity": "最實際用途是 CAP 教材、社群封面、課程角色與商品圖的批量在地化。商機要建立在能穩定保留繁中文字、品牌角色與版面，並比人工快至少 50%；Adobe／Figma 已整合，單純包 API 沒護城河。",
+      "action": "Try now｜用 45 分鐘拿一張有繁中文字、角色與三個物件的既有教材圖做四步測試：拆層、換標題、改一個物件色碼、輸出透明 PNG；記錄每步是否破壞未選區域與總修正次數。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-11-gemini-notebook-quality",
+      "title": "3｜Gemini Notebook 換上 Gemini 4：最多 600 份來源、引用與試算表計算明顯加強，還能完全關閉網路搜尋",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "source": "Google",
+      "publishedAt": "2026-12-09",
+      "category": "Try now",
+      "summary": "Gemini Notebook 已向 Google AI 訂閱者推出 Gemini 4 推理模型，能針對最多 600 份來源拆解查詢、綜合答案並提供更密集引用，也能關閉 web search，強制只依上傳資料回答。Google 的 NotebookBench 顯示新版本相對 Gemini 3 約 9 成情境被偏好、總 hallucination 降 93%、引用頻率增 21%；自來源寫碼計算試算表的可靠度約提升一倍，複雜問題完成時間快逾 33%。這些仍是 Google 內部評估，需自行抽查。",
+      "whyItMatters": "Codex 適合操作 repo 與產出程式，但把數十篇論文、表格和長文件整理成可回查引用的研究脈絡，不是它的最強介面。你已訂 Google Pro，這可能直接改善 NYCU 文獻綜合、claim-to-source mapping 與資料表核算，且不用新增訂閱。",
+      "opportunity": "它能先作為研究流程元件，不足以獨立成產品。若你能把來源導入、引用抽查、LLM judge 與錯誤回報做成可重現流程，才可能變成實驗室導入服務；風險是引用看似完整仍可能誤配。",
+      "action": "Try now｜限 60 分鐘：匯入 20–50 份同一研究題目的論文與一份結果表，關閉 web search，要求 10 個 claim-to-citation 與 3 個數值重算；人工核對後記錄正確率，低於 90% 就只把它當索引。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-11-mazda-astra-engineering",
+      "title": "4｜Astra 進入 Mazda 工程迴圈：自己改 CAD、網格化、跑碰撞與 CFD，再用結果決定下一輪設計",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "source": "OpenAI / Mazda",
+      "publishedAt": "2026-12-09",
+      "category": "Watch",
+      "summary": "OpenAI 12 月 9 日公布與 Mazda 的實作：團隊把工程準則寫進 Codex skills，Astra 隨後在 Siemens NX 修改幾何、用 HyperMesh 建網格並跑碰撞模擬；數十輪後，模擬中的 crash can 吸能接近矩形基準兩倍、重量更低且峰值力相同。另一流程在約 24 小時內跑數十個 OpenFOAM 設計，局部壓力損失降低 12.8%；四組、每組四個 Agent 協作後，得到模擬估計全車阻力低 9.3% 的設計。以 67 輛車資料建立的 surrogate 把平均阻力誤差降至 1.14%，並在四小時搜尋 1,200 多個方案。以上是模擬與 OpenAI／Mazda 案例，不等於量產驗證。",
+      "whyItMatters": "這不是 Codex 幫工程師寫一段 Python，而是 Agent 封閉了『改幾何→建網格→模擬→讀結果→再設計』的長迴圈，且多 Agent 共享結果。它展示 ChatGPT Plus＋一般 Codex session 目前很難自行複製的專業工具整合與長時間物理世界優化。",
+      "opportunity": "可類推到機器人、結構、熱流與製程，但門檻是專有模擬工具、可靠評估與工程責任。對個人開發者的近端機會不是做汽車，而是替一個窄 domain 把 simulator CLI、constraints、report 與 human approval 接成可驗證 skill。",
+      "action": "Watch｜若 NYCU 有現成 simulator，花 45 分鐘選一個有明確 objective／constraints 的小問題，列出 Agent 可呼叫命令、輸出檢查與人工批准點；沒有現成模擬器就不追。",
+      "score": "關聯 4/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-11-codex-vulnerability-response",
+      "title": "5｜Codex 不只找漏洞：OpenAI 用它比對 Exchange／SharePoint 風險、驗證影響並測試修補前的臨時防護",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "source": "OpenAI / Searchlight Cyber / Microsoft",
+      "publishedAt": "2026-12-08",
+      "category": "Watch",
+      "summary": "Searchlight Cyber 研究員用 Codex 與 OpenAI Daybreak 模型發現 Windows .NET 的 NemesIIS 漏洞鏈。OpenAI 隨後用 Codex 分析 Exchange Server 與 SharePoint Server binaries，在自有受控環境驗證：測試中的 Exchange 可被未登入遠端執行程式，SharePoint 則需具內容編輯權限。團隊與研究者向 Microsoft、CISA 通報，並在官方修補期間用 Codex 設計、測試臨時防護；Microsoft 已發布安全更新。OpenAI也擴大 Daybreak 給可信任研究者、維護者與關鍵服務組織。",
+      "whyItMatters": "你手上的 Plus＋Codex 可以協助 code review，但這個案例跨過『提出可疑程式碼』到『跨產品判定暴露面、在實驗環境重現、協調揭露並測 workaround』。真正差異是安全研究的受控環境、權限與協作網路，不是單一提示詞。",
+      "opportunity": "AI 會同時加速發現與修補，防守者的產品空間在 asset inventory、版本影響判定與 patch verification。這類工作高風險且需要授權；不應把公開案例轉成未授權掃描服務。",
+      "action": "Watch｜不用重現漏洞。花 30 分鐘確認自己的公開服務、Windows／.NET 依賴與自動更新狀態；若管理 Exchange 或 SharePoint，依 Microsoft 公告盤點版本並套用更新。",
+      "score": "關聯 4/5｜新能力 4/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-11-opportunity-verdict",
+      "title": "本期商機｜沒有足夠強的立即產品機會；先驗證『繁中教育素材的可控變體管線』是否真能省下人工",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Editorial decision",
+      "publishedAt": "2026-12-11",
+      "category": "商機",
+      "summary": "可信目標使用者是每週要做多尺寸、多語言教材與社群素材的小型補教／教育團隊；痛點是生成圖可看卻難改、繁中文字與角色容易漂移。最小 MVP 不是新編輯器，而是一條接現有素材的批次管線：鎖角色與版面、替換文字／色彩、輸出透明圖層並留下審核差異。分發可從 CAP 自有素材與 3 位教育內容製作者開始，按每套素材或月度處理量收費。關鍵風險是 Nano Banana 3、Adobe 與 Figma 已內建核心能力，且繁中準確率、API 成本與授權仍未驗證，因此本期判定尚不成立。",
+      "whyItMatters": "這個方向能用你既有教育場景取得真實資料與時間基準，不必先做平台；若連自有素材都省不了時間，就應立即停止。",
+      "opportunity": "升級條件：20 組真實素材中至少 90% 不需重排版、繁中文字錯誤率低於 2%、人工時間下降 50%，且兩位外部製作者願意付費。未達門檻就只把 Nano Banana 3 當個人工具。",
+      "action": "用 60 分鐘做 5 組素材 before／after，記錄生成成本、人工修正分鐘數與錯字；不要先寫 SaaS。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-11-watchlist",
+      "title": "觀察清單｜Gemini 個人 Agent、team minis 真實權限／價格、Nano Banana 3 繁中穩定度、Mazda 實體驗證、Daybreak 開放條件",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "Google / OpenAI",
+      "publishedAt": "2026-12-11",
+      "category": "Watchlist",
+      "summary": "下次只追五個升榜條件：Google 承諾的 consumer personal agent 是否向台灣 Google AI Pro 開放；team minis 的定價、審批紀錄與外部成功率；Nano Banana 3 在繁中換字、跨 10 輪角色一致性與 API 價格的第三方結果；Mazda 的設計是否通過高擬真或實體測試，而非只停在 simulation；OpenAI Daybreak 是否有一般維護者可申請的範圍、審核與安全邊界。Anthropic 本輪的 multi-agent governance 研究與其他例行模型消息沒有近端工作流改變，不升主榜。",
+      "whyItMatters": "這些證據才會決定你是否改工具、交出企業資料、建立影像管線或投資 simulator agent；供應商 demo 與內部 benchmark 仍不夠。",
+      "opportunity": "暫無。先用既有訂閱做兩個可量化測試，再決定是否投入。",
+      "action": "Watch｜不新增訂閱、不把敏感研究資料交給企業預覽，也不因單一案例建立產品。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 3/5"
+    }
+  ]
+}
