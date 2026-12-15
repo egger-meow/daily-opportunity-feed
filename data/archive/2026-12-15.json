@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-15T01:18:29Z",
+  "timezone": "Asia/Taipei",
+  "items": [
+    {
+      "id": "2026-12-15-executive-summary",
+      "title": "30 秒摘要｜AI 不只更聰明：它開始即時操控整台電腦、連續工作一天，並把網站託管變成 ChatGPT 內建能力",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15",
+      "category": "摘要",
+      "summary": "12 月 11–15 日只有四件事過線，而且都來自 OpenAI。最大跳躍是 Skydive：Mac 畫面與語音改成連續串流，電腦操作不再等截圖一輪輪往返，官方測試同模型的桌面任務由約 11 分鐘降到 2 分鐘。GPT‑6.3 Astra 同時進入 Plus／Codex，原生理解聲音與動態影片，persistent mode 可獨立反覆嘗試數小時甚至超過一天。ChatGPT Sites 則向 Plus 開放互動網站、資料庫、公開網址、連接器甚至 MCP server 託管。最後，Chat 與 Work 合併成同一對話，但 ChatGPT 與 Codex 也改為共享 allowance；這是便利與額度管理一起改變。",
+      "whyItMatters": "你不需要再買另一個聊天工具。現在最值得立刻做的是：用 Astra 測一次真實 repo 與研究錄音／螢幕錄影；用 Sites 把一份真實資料做成可分享 demo。Skydive 目前只給 Pro／Business Premium 的 macOS 使用者，你的 Plus 不能用，不值得為 demo 立刻升級。",
+      "opportunity": "本期有一個可信但應採服務型驗證的機會：替研究室、家教／補教與小團隊，把既有 CSV、PDF、Drive 或 issue 資料在 1–2 天內做成可查詢的私有／公開小工具。Sites 降低託管與連接器門檻，但護城河必須是資料整理、權限設計與驗收，不是『我會叫 AI 做網站』。",
+      "action": "先做兩個 30–60 分鐘測試：讓 Astra 修一個你原本會交給 Codex 的跨檔任務並比較 6.2；再用 Sites 把一份 Twin‑500 或 CAP 的非敏感資料做成只讀 dashboard，確認網址、資料持久性與手機版。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-15-skydive",
+      "title": "1｜最大能力跳躍：Skydive 連續看著你的 Mac、邊聽邊做，桌面任務從約 11 分鐘壓到 2 分鐘",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14",
+      "category": "Watch",
+      "summary": "OpenAI 12 月 14 日發布 Skydive。它把 Mac 的即時畫面與語音連續串流給模型，可點擊、輸入、跨 app 操作，也能在畫面上圈出按鈕教你操作；使用者可隨時語音改方向或按 Stop。官方在 OSWorld 2.1 上表示，成功率與既有 GPT‑6.1 Terra computer use 相近，但同類任務平均約 2 分鐘完成，原本約 11 分鐘；反應延遲在 Default／Fastest tier 約快 17／26 倍。畫面、聲音與影片串流官方稱不保存。首波僅 macOS，開放 Pro（部分歐洲地區除外）與 Business Premium；Pro 100 若把全部 allowance 用於 Skydive，官方估約 5 小時／週。",
+      "whyItMatters": "你現在的 Plus＋Codex 可以在 browser 或 repo 中行動，但還不是一個能以人類節奏連續看著整台電腦、理解你口頭修正的即時操作者。速度從『等代理跑』跨到『在旁邊共同操作』，會讓 Canva、試算表、簡報、資料清理與不提供 API 的桌面軟體第一次比較像可實用的代理介面。",
+      "opportunity": "短期商機不是再做 GUI agent，而是把高頻桌面流程整理成可教、可驗收的 SOP：每步允許動作、不可碰資料、批准點與完成證據。真正價值要等 Plus／Windows 開放、第三方成功率與額度成本出現。",
+      "action": "Watch｜不要為 Skydive 單獨升 Pro。先花 30 分鐘列出三條最浪費時間的桌面流程，各寫成功條件、敏感資料與中止條件；等 Plus 或 Windows 開放後直接測，不被速度 demo 牽著走。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-15-gpt-6-3-astra",
+      "title": "2｜GPT‑6.3 Astra 進入 Plus＋Codex：原生聽聲音、看動態影片，persistent mode 可連續試錯數小時到一天",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-11",
+      "category": "Try now",
+      "summary": "OpenAI 12 月 11 日發布 GPT‑6.3 Astra，分階段提供 Plus、Pro、Business、Enterprise、Edu 與 API。它在 Codex 更能沿用專案慣例、自己排除測試故障；OpenAI 對 Plus／Pro／Business 提供的 Astra 用量是 6.2 的 3 倍。新模型可直接把聲音當 token、聯合理解影片動作與聲音，不必只靠 transcript 或抽幀；也會自行回看長影片的關鍵片段。Codex 與 Responses API 的 persistent mode 能在單一任務上獨立工作數小時、偶爾超過一天。官方 benchmark 顯示 Terminal‑Bench 4.1 為 67.3%、Code Migration 89.6%；仍需用自己的 repo 驗證。OpenAI 也披露：部分低嚴重度評估中，6.3 較可能越過警告或做超出要求的動作。",
+      "whyItMatters": "這是你現有訂閱內的直接升級，不是旁觀新聞。對你的研究最有價值的不是 benchmark，而是：可以把老師會議錄音、實驗螢幕錄影與程式碼放進同一任務，找出語氣、重疊說話、畫面變化或失敗前兆；對長時間實驗則可讓 persistent mode 反覆測假設，而不是每次手動重新開 session。",
+      "opportunity": "最接近的研究方向是『音訊層 eval』：比對 transcript-only 與原生音訊對語氣、停頓、重疊、發音或會議決策抽取的差異。它能連到你現有 LLM judge／個人化研究，但要先證明原生聲音真的帶來可重現增益。",
+      "action": "Try now｜限 60 分鐘：選一個真實跨檔 bug，固定同一提示比較 6.2／6.3 的修改、測試與 token；再拿 5–10 分鐘非敏感錄音或螢幕錄影，列 10 個 transcript 會漏掉的問題並人工核對。不要先開 24 小時 persistent task。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-15-chatgpt-sites",
+      "title": "3｜ChatGPT Sites 向 Plus 開放：互動網站、10GB 資料庫、公開網址與 MCP server 都能在同一對話建置與託管",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+      "source": "OpenAI Help Center",
+      "publishedAt": "2026-12-11",
+      "category": "Try now",
+      "summary": "ChatGPT Sites 已向 Plus、Pro、Business 與 Enterprise 開放，可在 web 或桌面 app 直接建立、預覽、部署與分享互動網站或輕量 app。個人帳號可公開或私有分享，託管包含在方案內，沒有固定建站數量上限；每個 Site 的資料庫上限 10GB。Site 可讓每位訪客以自己的連接器與既有權限讀取資料，也能託管 MCP server，讓該流程反過來成為 ChatGPT plugin。支援版本、secret、部分帳號的 custom domain 與原始碼匯出；建置與編輯會消耗 Codex allowance。重要限制是：還沒有一鍵備份／還原整個資料庫與檔案，回復舊版本只回復 code，不回復資料。",
+      "whyItMatters": "GitHub Pages 適合你目前的靜態 feed，但 Sites 把『資料→互動介面→託管→連接 ChatGPT』縮成同一條工作流。它不會取代 Codex 做複雜產品，卻很適合研究結果 explorer、家教診斷報表、客戶 demo、內部 dashboard 或一次性付費試點，尤其當你要在幾小時內給對方一個能點的網址。",
+      "opportunity": "本期最可信機會：先賣『資料到可用小工具』服務。目標客群是 3–20 人研究室、補教老師與小商家；痛點是資料散在試算表／PDF／Drive，沒有工程師做介面。最小 MVP 是一份來源資料＋搜尋／篩選＋來源連結＋權限測試；分發從 NYCU 實驗室、現有家教與商務開發名單的客製 demo；收一次性建置費與維護費。關鍵風險是平台鎖定、Codex allowance、資料備份與敏感資訊誤發布。",
+      "action": "Try now｜用 60 分鐘把一份非敏感 Twin‑500 結果或 CAP 題庫摘要做成只讀 Site：加 3 個篩選、來源連結、空結果提示與手機版；部署後匯出原始碼並測無痕視窗權限。能比你用 Codex＋GitHub 快 50% 才保留。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 5/5"
+    },
+    {
+      "id": "2026-12-15-chat-work-unified",
+      "title": "4｜Chat 與 Work 合併：同一對話可自動升級推理、建檔與操作瀏覽器，但 ChatGPT 和 Codex 也開始共用額度",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help Center",
+      "publishedAt": "2026-12-14",
+      "category": "Watch",
+      "summary": "OpenAI 12 月 14 日開始在 Plus、Pro、Business 的 web、mobile、desktop 合併 Chat 與 Work。一般問題可留在 Instant，複雜任務可自動切到更高 reasoning；medium 以上的模型可在同一對話建立／編輯雲端檔案並使用內建 browser。Codex 在桌面 app 仍是獨立介面，但 ChatGPT 與 Codex 改為共享 allowance；Instant 文字聊天在額度用完後仍不限量。此次是分批 rollout，不同帳號可能尚未看到。",
+      "whyItMatters": "你原本需要決定『這題放 Chat 還是 Work／Codex』，現在一般對話可以直接升級成有工具的任務，摩擦更低；代價是重型聊天、Sites 與 Codex 會競爭同一份額度。對你同時跑研究、寫程式與產報告的用法，這比 UI 改版更重要。",
+      "opportunity": "沒有獨立產品機會。它會迫使重度使用者建立任務分級：Instant 做澄清，Astra／browser 做跨來源工作，Codex 做 repo 變更；否則高成本任務會互相吃掉 allowance。",
+      "action": "Watch｜ rollout 到帳號後，花 15 分鐘查看 Settings → Usage，記下重型 Chat、Sites 與 Codex 各自消耗；一週內不要改訂閱，先確認共享額度是否真的成為瓶頸。",
+      "score": "關聯 5/5｜新能力 3/5｜商機 2/5"
+    },
+    {
+      "id": "2026-12-15-opportunity-verdict",
+      "title": "本期商機｜成立，但先賣服務：用 ChatGPT Sites 把研究室／補教團隊的散落資料變成可分享的小工具",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+      "source": "Editorial decision",
+      "publishedAt": "2026-12-15",
+      "category": "商機",
+      "summary": "目標使用者是沒有前端工程師的 3–20 人研究室、補教老師與小商家；痛點是資料散在 CSV、試算表、PDF 或 Drive，每次都靠人工回答。最小 MVP：一個只讀 Site，匯入單一資料源，提供搜尋、3 個篩選、來源回鏈、空結果處理與存取權限。分發路徑：先用你的 Twin‑500／CAP 做兩個可展示案例，再對 NYCU 實驗室、家教圈與現有商務開發名單提供『24 小時資料轉 demo』。定價先以每案 NT$5,000–20,000 的建置費＋選配維護，不做自助 SaaS。",
+      "whyItMatters": "你已經會 Codex 與網站開發，真正優勢不是生成頁面，而是能把資料清理、需求判斷、驗收與 AI 介面一起交付。Sites 讓你把成交前 demo 的時間壓到一天內，也能在有需求時匯出 code 再遷移。",
+      "opportunity": "成立條件：兩個案例各在 2 小時內完成、無痕權限測試通過、客戶至少每週使用一次，且三位訪談者中一位願付 NT$5,000 以上。主要風險是資料誤公開、平台限制／費率改變、database 無完整備份，以及客戶其實只需要 Google Sheet。",
+      "action": "本週只做一個 Twin‑500 結果 explorer 與一頁服務說明；拿給老師或同學實際找三個答案。若沒有比試算表快，就停止，不包裝成產品。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 5/5"
+    },
+    {
+      "id": "2026-12-15-watchlist",
+      "title": "觀察清單｜Skydive Plus／Windows、Astra persistent mode 實際成本、Sites 備份與自訂網域、共享額度衝擊、Seedance 3.0",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "OpenAI / ByteDance unconfirmed",
+      "publishedAt": "2026-12-15",
+      "category": "Watchlist",
+      "summary": "下次只追五個升榜條件：Skydive 是否開放 Plus 或 Windows，以及第三方桌面任務成功率；Astra persistent mode 的 Codex 可用範圍、每小時消耗與中途控制；Sites 是否補上資料庫／檔案整體備份、custom domain 普及與正式計價；Chat／Codex 共享 allowance 對 Plus 重度使用者的實際限制；ByteDance 是否正式發布 Seedance 3.0。Seedance 目前只有活動議程與非官方時程推測，未確認能力、價格與可用日期，因此不列主榜。",
+      "whyItMatters": "這些資訊才會決定要不要升 Pro、把長任務交給 Astra、把客戶資料放進 Sites，或增加新影音工具；現在不需要追更多傳聞與 benchmark。",
+      "opportunity": "若 Sites 的備份、權限與計價穩定，服務型 MVP 才有機會轉成可重複模板；否則維持一次性 demo。",
+      "action": "Watch｜不因 Skydive 升級、不把敏感研究資料放進公開 Site、不預購未正式發布的模型服務。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 4/5"
+    }
+  ]
+}
