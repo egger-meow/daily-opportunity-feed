@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-12-22T01:18:00Z",
+  "timezone": "Asia/Taipei",
+  "items": [
+    {
+      "id": "2026-12-22-executive-summary",
+      "title": "30 秒摘要｜這輪不是再多幾個模型：你現有 Plus 得到即時看畫面的全雙工語音，Google Pro 得到高速 agent 模型，ChatGPT 也直接吃下整條行銷工作流",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI / Google / Anthropic",
+      "publishedAt": "2026-12-22",
+      "category": "摘要",
+      "summary": "12 月 18–21 日只有五件事過線。最大實用跳躍是 GPT‑Live‑1.2：已成為 Plus 的預設 voice model，在 iOS／Android 可一邊看相機或共享螢幕、一邊聽你並同時回話；API 也把即時影音明確定價為每分鐘 US$0.07。Google 同日推出 Gemini Helium，進入你已有的 Google AI Pro，主打高頻 agent、coding 與 parallel subagents；官方稱相較 Hydrogen 在預設推理下少 40% 以上 output tokens，xhigh coding turn 最快可達 2 倍。OpenAI 的 Marketing plugin 則能把研究、品牌規範、素材、廣告與成效分析串成同一對話，對 PaperBond 是可立即驗證的成長工具。Anthropic 在 12 月 21 日發布 Opus／Sonnet 5.6，1M context、128K output、價格不變，但 migration 有 thinking、structured output 與資料保留陷阱。Claude 瀏覽器也開始保存登入並安全填 PIN／驗證碼，代表雲端代理終於跨過重複登入摩擦，但目前美國限定。",
+      "whyItMatters": "你不需要改掉 ChatGPT Plus＋Codex 主力組合，也不需要加買 Claude。這週真正值得花時間的是：用 GPT‑Live‑1.2 做一次手機螢幕／實物指導；用 Helium 對一個真實 repo 小任務和 Codex 比速度與返工；把 PaperBond 的品牌、家長痛點與現有頁面交給 Marketing plugin，產出一個可上線的招生實驗。",
+      "opportunity": "本期沒有足夠證據支持新的獨立 SaaS。最可信的金錢回報是用 Marketing plugin 加速 PaperBond 轉換實驗；Claude saved login 與 GPT‑Live API 雖創造新介面，但平台本身會迅速商品化。",
+      "action": "本週只做三個 15–30 分鐘 A/B：GPT‑Live 看著 PaperBond 手機頁做即時家長走查；Helium 與 Codex 各修同一個 scoped issue；Marketing plugin 讀現有品牌素材後產出一頁 campaign brief 與兩版 CTA。沒有可量化提升就不增加工具。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-22-gpt-live-1-2",
+      "title": "1｜最大能力跳躍：GPT‑Live‑1.2 已進你的 Plus，手機可邊看畫面、邊聽你、邊說話，不再只是輪流的視訊問答",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18",
+      "category": "Try now",
+      "summary": "GPT‑Live‑1.2 把原本全雙工音訊延伸到即時影片：模型說話時仍持續處理你的聲音與相機／手機共享畫面，可隨場景變化修正指導、分辨吵雜環境中的說話者，也能把複雜查詢委派給 frontier model。它已是 ChatGPT、Codex、Dots 中 Plus／Pro／Business／Enterprise 的預設 voice model；Plus 在 iOS／Android 可用 live video 與 screen sharing。API 支援 WebRTC，活動音訊每分鐘 US$0.05、分享影片 US$0.07，後端模型與工具另計。",
+      "whyItMatters": "上一期 Gemini Live Duplex 1 需要你額外進 AI Studio；這次同類能力直接進你每天使用的 ChatGPT Plus，而且能看手機畫面。它不是取代 Codex 寫程式，而是補上 Codex 不擅長的實體世界與即時口頭回饋：旅行看標誌、健身動作、PaperBond 手機 UI、實驗畫面與口試演練。",
+      "opportunity": "API 的固定分鐘費讓即時家教、遠端導覽與視覺客服第一次比較容易估成本；但通用 live assistant 沒有護城河。若要做，差異必須是特定任務規準、錯誤偵測資料與人工接手。",
+      "action": "Try now｜用手機分享 PaperBond 首頁，扮成第一次看到的家長邊滑邊問，要求模型只在卡住或誤解時插話；記 10 個摩擦點並與一般截圖分析比較。再拿東京行程實測一次日文招牌／菜單即時翻譯。",
+      "score": "關聯 5/5｜新能力 5/5｜商機 4/5"
+    },
+    {
+      "id": "2026-12-22-gemini-helium",
+      "title": "2｜Gemini Helium 直接進 Google AI Pro：用更少 token 跑高速 coding、工具呼叫與平行 subagents",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-18",
+      "category": "Try now",
+      "summary": "Gemini Helium 是 Google 為高頻、低延遲 agent 工作推出的新模型，1M context，API 價格每百萬 input／output token US$1.50／7.50。官方稱預設 thinking 可用少 40% 以上 output tokens 達到 Hydrogen 最高 intelligence score；內部 live coding 在 medium 成本低 20–30%，xhigh coding turn 最快 2 倍，Agent Arena 任務中位時間少 43%、成本少 17%。它已進 Gemini API、AI Studio、Antigravity、Gemini app，以及 Google AI Pro／Ultra 的 Search AI Mode，並成為新 Gemini agent 的預設模型。",
+      "whyItMatters": "你已付 Google AI Pro，不需新增訂閱。Helium 的定位不是打最難的開放式問題，而是把 scoped edit、查檔、測試、UI iteration 與 25 個平行 tester 類任務做快、做便宜；這正是 Codex 主代理常需要委派的工作。官方數字不能代替你 32 萬行 PaperBond 或 CLARITY repo 的真實返工率。",
+      "opportunity": "適合降低內部開發與批次研究成本，不是可單獨販售的產品。若能穩定做 subagent／eval worker，可把昂貴模型留給規劃與整合。",
+      "action": "Try now｜固定一個 20–40 分鐘的 scoped issue，例如 PaperBond 小型 UI 修正或 CLARITY 特徵消融腳本；Helium 與 Codex 使用同一 acceptance criteria，比完成時間、diff 範圍、測試通過與人工返工。只有快 30% 且品質不降才納入。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-22-chatgpt-marketing",
+      "title": "3｜ChatGPT Marketing plugin 把品牌資料、客戶研究、Canva／Drive 素材與成效分析串成同一條 campaign 工作流",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18",
+      "category": "Try now",
+      "summary": "OpenAI 12 月 18 日推出 ChatGPT for Marketing。plugin 可從 Google Drive、Slack、Dropbox、Asana、Airtable、Canva、Descript 等連接器讀取品牌規範、研究、設計與歷史 campaign，建立可重用的 marketing Space；同一對話內可做客戶聲音與競品研究、campaign brief、品牌語氣 email／ads／landing copy、視覺與影片，並分析轉換與預算浪費後回到工具執行。正分批向 Plus、Pro、Business、Enterprise、Edu 全球 rollout，實際整合依地區與權限。",
+      "whyItMatters": "一般 ChatGPT 早就會寫廣告詞；真正的新能力是它能持續引用 PaperBond 的家長訪談、品牌規範、LINE OA 流程與過去素材，而不是每次重新貼 context，並把研究→brief→素材→成效放在一個可追來源的工作流。這比再試一個 copywriting 工具更可能改變你現在的產品行銷。",
+      "opportunity": "不是新 SaaS，而是 PaperBond 的直接營收槓桿。目標客群已明確是國中會考家長；痛點是看不懂孩子弱點、紙本與數位脫節；最小實驗是一個家長痛點 landing section＋LINE OA CTA＋兩版素材。分發走既有網站與家長圈，成功指標是 CTA 點擊、加好友與免費體檢完成率。",
+      "action": "Try now｜安裝後只連非敏感品牌資料，要求它從現有首頁、家長痛點與教材範例產出一頁 campaign brief、兩版 hero／CTA、3 則 LINE OA 文案，且每個主張回鏈來源；實際上線一個 A/B，不接受只產文件。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 5/5"
+    },
+    {
+      "id": "2026-12-22-claude-5-6",
+      "title": "4｜Claude Opus／Sonnet 5.6：1M context、128K output、價格不變；Opus 接近更高階 Fable，但遷移有三個相容性陷阱",
+      "url": "https://claude.com/changelog",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-21",
+      "category": "Watch",
+      "summary": "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，主打長時間 agentic coding 與專業工作。兩者皆支援 1M context、128K output；Opus 每百萬 input／output token US$4／20，Sonnet US$2／10，與前代價格帶一致。官方 system card 表示 Opus 5.6 在多項 scientific research、CAD、模擬機器人、法律與 AI R&D 任務提升，整體多處匹敵或超過 Fable 5.2；Sonnet 5.6 約相當於 Opus 5.5。重要 migration 差異：Sonnet thinking 永遠開啟、structured outputs 不再保證 schema match、Opus 預設需要資料保留，ZDR 使用者要先確認資格。",
+      "whyItMatters": "這是少數可能讓你加測 Claude 的發布，但還沒有證據足以取代 Astra＋Codex。對 32 萬行 PaperBond、長 repo audit 與研究資料，1M context 和長 agent 任務有吸引力；然而你現在已付 Plus，真正決策應由同一個跨檔任務的正確率、返工與成本決定，而不是 benchmark。",
+      "opportunity": "沒有獨立商機。若 API 要進研究 pipeline，先處理 JSON schema 驗證、thinking budget 與資料留存，否則 5.6 的能力升級會被可靠性問題抵消。",
+      "action": "Watch｜不要先訂 Claude。用 API 或一次性可用額度，挑一個 Codex 已完成、可客觀驗證的跨檔 bug 做 blind comparison；同時強制 JSON validator，記錄 schema failure、總成本與人工修正。只有明顯勝出才考慮加工具。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 2/5"
+    },
+    {
+      "id": "2026-12-22-claude-saved-logins",
+      "title": "5｜Claude 雲端瀏覽器開始記住登入：密碼不暴露給模型，可用 passkey 核准，代理終於能跨 session 回到已登入網站",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-18",
+      "category": "Watch",
+      "summary": "Claude browser task 現可把一次登入保存供之後使用，密碼欄位對 Claude 隱藏，預設以 passkey 解鎖並逐次核准；部分登入可設 Always allow。Anthropic 同時加入安全表單輸入 PIN／API key，以及 Team 方案在使用者同意後尋找並填入一次性驗證碼。這讓雲端代理不必每次卡在登入牆。限制很大：目前只在美國逐步 rollout，限 Pro／Max／Ultra 的 Claude／Duet 雲端瀏覽器，許多銀行與 SSO 不能保存；Always allow 時 Anthropic 持有可解密密鑰。",
+      "whyItMatters": "ChatGPT Plus＋Codex 已能操作 browser，但跨 session 的登入摩擦仍是長期自動化硬邊界。這個發布顯示平台開始把 credential custody、核准與代理執行拆開，未來訂房、查帳、後台操作才可能從一次性 demo 變成可重複流程。你在台灣目前不能用，也不值得為此訂 Claude。",
+      "opportunity": "可信的機會不是做另一個 password manager，而是替特定業務流程設計最小權限、核准點與完成證據。現階段地區、網站與安全限制太多，不能承諾無人值守服務。",
+      "action": "Watch｜不新增訂閱。先把一條常用登入流程列出：需要哪些網站、哪些步驟可自動、何時必須人工核准、成功證據與撤銷方式；等台灣 rollout 或 ChatGPT 出現同等能力再測。",
+      "score": "關聯 4/5｜新能力 5/5｜商機 3/5"
+    },
+    {
+      "id": "2026-12-22-opportunity-verdict",
+      "title": "本期商機｜沒有新的獨立產品值得開工；最可信的錢是讓 ChatGPT Marketing 直接提高 PaperBond 的家長轉換",
+      "url": "https://help.openai.com/en/articles/20001758-getting-started-with-chatgpt-for-marketing",
+      "source": "Editorial decision",
+      "publishedAt": "2026-12-22",
+      "category": "商機",
+      "summary": "本期四個底層能力——全雙工影片、快速 agent 模型、Claude 5.6、保存登入——都會被大型平台快速商品化，不適合 solo engineer 直接正面競爭。Marketing plugin 則有一個已存在的目標與分發面：PaperBond 的國中會考家長、網站與 LINE OA，因此最小可行機會是成長實驗，不是新產品。",
+      "whyItMatters": "你已花大量工程時間補 PaperBond 的登入、推播、戰報與金流；現在更缺的是把『免費體檢→看懂弱點→LINE 追蹤→訂閱』說清楚並量測。Marketing plugin 若不能提升真實 conversion，就只是更漂亮的文案產生器。",
+      "opportunity": "目標使用者：孩子英文約 60–80 分、家長不知道弱點在哪。痛點：一般題庫只有分數，紙本與後續練習斷裂。MVP：一個首頁 hero、免費體檢 CTA、LINE OA 加好友後的弱點戰報。分發：既有網站、家教／家長圈與 LINE。變現：NT$149/月或年繳方案。關鍵風險：流量不足、免費體檢沒有帶來信任，以及文案承諾超過產品實際效果。",
+      "action": "48 小時內只上線一個 A/B：現版對『3 分鐘看見孩子最容易丟的 25 分』，兩版各至少 100 次有效瀏覽，觀察 CTA 點擊與 LINE 加好友；樣本不足就先補分發，不再改 UI。",
+      "score": "關聯 5/5｜新能力 3/5｜商機 5/5"
+    },
+    {
+      "id": "2026-12-22-watchlist",
+      "title": "觀察清單｜Claude 5.6 真實 coding 勝率、GPT‑Live 影片誤判、Helium quota、Marketing rollout、Manus Creative Studio 與 Stripe agent 金流",
+      "url": "https://www.aiposthub.com/",
+      "source": "OpenAI / Google / Anthropic / AI郵報",
+      "publishedAt": "2026-12-22",
+      "category": "Watchlist",
+      "summary": "下次只追五個升榜條件：Claude 5.6 是否在大型 repo 的可重現測試明顯勝過 Astra／Codex，且 structured output 與資料留存問題修復；GPT‑Live‑1.2 對快速動作、小字與『以為你已做完』的誤判率；Gemini Helium 在 Google AI Pro 的實際 quota、Antigravity 可用性與並行 subagent 成本；Marketing plugin 是否對台灣 Plus 帳號完整開放。另觀察兩個尚未升主榜的實作面：Manus Creative Studio 能只重生單一鏡頭並保留其他剪輯；Stripe 官方 agent／MCP／usage billing 工具已整合，但目前只是開發套件，不構成產品機會。",
+      "whyItMatters": "只有真實勝率、rollout、quota 與轉換數據會改變你的工具與商業決策；星數、demo 與單一 benchmark 不會。",
+      "opportunity": "若 PaperBond A/B 有提升，下一步才是把 winning brief、素材與指標整理成可重複 campaign skill；若沒有，問題是分發或產品價值，不是缺更多 AI 工具。",
+      "action": "Watch｜保留三個實測結果：Live 影片錯誤清單、Helium vs Codex 任務表、PaperBond A/B。其餘只追官方 rollout，不安裝新的 MCP 或影音訂閱。",
+      "score": "關聯 5/5｜新能力 4/5｜商機 4/5"
+    }
+  ]
+}
